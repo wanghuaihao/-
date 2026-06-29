@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+.idea/
+.vscode/
+*.pkl
+models/
+reports/~$*
+.DS_Store
+*.egg-info/
